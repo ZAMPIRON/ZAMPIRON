@@ -38,6 +38,7 @@ Sou **Técnico em Desenvolvimento de Sistemas**, de **Jundiaí - SP**, e gosto d
       <h3 align="center">🤝 Buddy Matcher</h3>
       <p>Aplicação web que forma duplas de projeto entre alunos de cursos online.</p>
       <p><b>Contexto:</b> projeto final do CS50x.</p>
+      <p align="center"><a href="https://github.com/ZAMPIRON/myproject"><b>Ver repositório →</b></a></p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">💡 Morse via MQTT</h3>
