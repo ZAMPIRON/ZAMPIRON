@@ -70,7 +70,7 @@ Git • GitHub • VS Code • Linux (Ubuntu) • Microsoft Azure • Excel
 
 ## 🎵 Além do código
 
-Percussionista na OFAJ e na Orquestra Sinfônica do Guri de Jundiaí, faixa azul de jiu-jitsu e voluntário no Natal Solidário.
+Percussionista na OFAJ e atualmente bolsista na Orquestra Sinfônica do Guri de Jundiaí, faixa azul de jiu-jitsu e voluntário no Natal Solidário.
 
 ---
 
