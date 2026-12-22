@@ -10,27 +10,67 @@
 
 ## About
 
-- 🎓 Ensino Médio no **SESI-SP**  
-- 💻 Técnico em **Desenvolvimento de Sistemas** no **SENAI-SP**  
-- 🔍 Curioso e determinado, resolvo problemas com código e busco sempre criar soluções que impactem positivamente  
+- 🎓 Ensino Médio no **SESI-SP**
+- 💻 Técnico em **Desenvolvimento de Sistemas** no **SENAI-SP**
+- 🎯 Quero cursar **Ciência da Computação**
+- 📍 Jundiaí - SP
+- 🔍 Curioso e determinado, resolvo problemas com código e busco sempre criar soluções que impactem positivamente
 - 🌍 Busco evoluir em cada projeto e contribuir com ideias inovadoras
+
 <div align="center">
-  <a href="https://github.com/ZAMPIRON/CERTIFICADOS">Veja meus Certificados!</a>
+  <a href="https://zampiron.github.io/portfolio">Portfólio</a> •
+  <a href="https://github.com/ZAMPIRON/CERTIFICADOS">Certificados</a> •
+  <a href="mailto:gustavo.zampiron@gmail.com">E-mail</a>
 </div>
 
 ---
 
-### 🌐 Desenvolvimento Web
-- HTML e CSS  
-- Python
-- MySQL
-- C
-### 🐍 Back-End
-- Python  
-### 🔧 Ferramentas
-- Git & GitHub  
-- VS Code  
-- Projetos práticos do curso SENAI
+## 🚀 Projetos em destaque
+
+- **[FrequencyON](https://github.com/ZAMPIRON/tcc-frequencyon)**: meu TCC no SENAI. Sistema de presença escolar com reconhecimento facial e totem, que sinaliza alunos em risco de evasão. Sou líder da equipe e programador principal.
+- **Buddy Matcher**: aplicação web que forma duplas de projeto entre alunos de cursos online. Projeto final do CS50x.
+- **Código Morse via MQTT**: interface web que envia mensagens por um broker Mosquitto para um Arduino, que as pisca em um LED.
+
+---
+
+## 🛠️ Tecnologias
+
+### 💬 Linguagens
+Python • C • JavaScript • SQL • HTML • CSS • VBA
+
+### ⚙️ Back-End
+Flask • Flask-SQLAlchemy • SQLAlchemy • Flask-WTF • Jinja
+
+### 🎨 Front-End
+HTML • CSS • JavaScript • Bootstrap • Chart.js
+
+### 👁️ Visão Computacional
+OpenCV • face_recognition • dlib
+
+### 🗄️ Banco de Dados
+MySQL • SQLite
+
+### 🔌 Hardware e IoT
+Arduino • Raspberry Pi • MQTT (Mosquitto)
+
+### 🔧 Ferramentas e Infraestrutura
+Git • GitHub • VS Code • Linux (Ubuntu) • Microsoft Azure • Excel
+
+---
+
+## 📜 Cursos e certificados
+
+- **CS50x**: Introdução à Ciência da Computação, Harvard (edX)
+- **Programação Python**: Prime Cursos, 50 h (2024)
+- **Linguagem SQL**: Prime Cursos, 35 h (2024)
+- **Excel do Básico ao Avançado + VBA**: Prime Cursos, 30 h (2024)
+- **Introdução ao MySQL**: Alfahelix (2023)
+
+---
+
+## 🎵 Além do código
+
+Percussionista na OFAJ e na Orquestra Sinfônica do Guri de Jundiaí, faixa azul de jiu-jitsu e voluntário no Natal Solidário.
 
 ---
 
